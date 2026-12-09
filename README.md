@@ -2,7 +2,9 @@
 
 Portal pembelajaran bahasa Jepang interaktif berbasis web yang memadukan kurikulum dasar–menengah (JLPT N5–N4), latihan refleks aksara Kana, ensiklopedia kosakata tematik, dan panduan tata bahasa terstruktur dalam antarmuka tipografi modern.
 
-Demo langsung: [https://weinssy.github.io/Hongo-Study/](https://weinssy.github.io/Hongo-Study/)
+Demo langsung:
+- **Vercel (Utama)**: [https://hongo-study.vercel.app/](https://hongo-study.vercel.app/)
+- **GitHub Pages (Mirror masa peralihan)**: [https://weinssy.github.io/Hongo-Study/](https://weinssy.github.io/Hongo-Study/)
 
 ---
 
@@ -42,7 +44,7 @@ Hongo Study dirancang untuk memberikan pengalaman belajar mandiri yang sistemati
 | Templating | Handlebars | Modularisasi komponen header, footer, dan konteks path |
 | Teks Jepang | Wanakana 5.3 | Deteksi dan konversi Hiragana, Katakana, dan Romaji |
 | Grafis 3D | Three.js & WebGL | Rendering model interaktif anatomi dan lanskap arsitektur |
-| Deployment | GitHub Actions & Pages | Pipeline CI/CD otomatis pada branch utama |
+| Deployment | Vercel & GitHub Pages | Vercel Git Integration (utama) & GitHub Actions/Pages (mirror masa peralihan) |
 
 ---
 

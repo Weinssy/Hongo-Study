@@ -1,0 +1,9 @@
+android/
+dist-android/
+resources/
+anti-slop/
+docs/
+.agent/
+.unslopovich/
+.vscode/
+.github/
