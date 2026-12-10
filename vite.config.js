@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import handlebars from 'vite-plugin-handlebars';
 import { copyFile, cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { resolve } from 'path';
-import { vocabularyCount } from './js/quiz-data.js';
+import { vocabularyCount } from './src/js/data/quiz-data.js';
 
 const isAndroid = process.env.BUILD_TARGET === 'android';
 const LATIHAN_PAGES = ['/latihan.html', '/tebak-huruf.html', '/kuis.html', '/percakapan.html', '/flashcard.html'];
@@ -17,7 +17,7 @@ function androidFontsVirtualPlugin() {
     },
     load(id) {
       if (id === resolvedId) {
-        return isAndroid ? `import './js/android-fonts.js';` : 'export {};';
+        return isAndroid ? `import './src/js/android/android-fonts.js';` : 'export {};';
       }
     }
   };

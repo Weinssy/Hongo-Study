@@ -1,8 +1,8 @@
-import { quizData } from './quiz-data.js';
-import { escapeHtml, isCorrectChoice, shuffle } from './study-core.js';
-import { getWrongAnswers, recordAnswer, recordVisit } from './progress.js';
-import { speakJapanese } from './speech.js';
-import { mountPage } from './page-lifecycle.js';
+import { quizData } from '../data/quiz-data.js';
+import { escapeHtml, isCorrectChoice, shuffle } from '../core/study-core.js';
+import { getWrongAnswers, recordAnswer, recordVisit } from '../core/progress.js';
+import { speakJapanese } from '../core/speech.js';
+import { mountPage } from '../core/page-lifecycle.js';
 
 export function init(signal) {
 

@@ -288,7 +288,7 @@ export function initMainPageContent(signal, { closeMenu, onThemeToggle, onFuriga
 
   exportButton?.addEventListener('click', async () => {
     if (isAndroidBuild) {
-      const { exportProgressNative } = await import('./android-bridge.js');
+      const { exportProgressNative } = await import('../android/android-bridge.js');
       if (await exportProgressNative()) return;
     }
     const url = URL.createObjectURL(new Blob([JSON.stringify(exportProgress(), null, 2)], { type: 'application/json' }));
@@ -352,7 +352,7 @@ export function initMainPageContent(signal, { closeMenu, onThemeToggle, onFuriga
       manualCheckBtn.textContent = 'Memeriksa...';
       if (updateCheckStatus) updateCheckStatus.textContent = 'Menghubungi server pembaruan...';
       try {
-        const { checkForUpdatesManual } = await import('./android-updater.js');
+        const { checkForUpdatesManual } = await import('../android/android-updater.js');
         const result = await checkForUpdatesManual();
         if (updateCheckStatus && result?.message) {
           updateCheckStatus.textContent = result.message;

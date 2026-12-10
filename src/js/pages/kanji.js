@@ -1,7 +1,7 @@
-import { KANJI_CATEGORIES, KANJI_N5 } from './kanji-data.js';
-import { escapeHtml } from './study-core.js';
-import { SPEAKER_ICON_SVG, speakJapanese } from './speech.js';
-import { mountPage } from './page-lifecycle.js';
+import { KANJI_CATEGORIES, KANJI_N5 } from '../data/kanji-data.js';
+import { escapeHtml } from '../core/study-core.js';
+import { SPEAKER_ICON_SVG, speakJapanese } from '../core/speech.js';
+import { mountPage } from '../core/page-lifecycle.js';
 
 const PAGE_SIZE = 30;
 

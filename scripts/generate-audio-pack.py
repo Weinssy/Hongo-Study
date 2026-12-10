@@ -11,7 +11,7 @@ import edge_tts
 ROOT = Path(__file__).resolve().parent.parent
 PHRASES_FILE = ROOT / "scripts" / "audio-phrases.json"
 AUDIO_DIR = ROOT / "public" / "audio"
-MANIFEST_FILE = ROOT / "js" / "audio-manifest.json"
+MANIFEST_FILE = ROOT / "src" / "js" / "data" / "audio-manifest.json"
 VOICE = "ja-JP-NanamiNeural"
 CONCURRENCY = 8
 

@@ -6,7 +6,7 @@ let activeAudio;
 
 async function getAudioManifest() {
   if (!manifestPromise) {
-    manifestPromise = import('./audio-manifest.json')
+    manifestPromise = import('../data/audio-manifest.json')
       .then((mod) => mod.default || mod)
       .catch(() => ({}));
   }
@@ -107,10 +107,10 @@ export async function speakJapaneseDetailed(text, { rate = 0.92, button = null }
         setTimeout(clearBusy, 450);
         if (res?.spoken) return { spoken: true, engine: res.engine || 'android-tts' };
         if (res?.reason === 'missing_voice') {
-          const { showToast } = await import('./android-bridge.js');
+          const { showToast } = await import('../android/android-bridge.js');
           showToast('Suara Jepang (ja-JP) belum terpasang di Pengaturan Text-to-Speech HP.');
         } else if (res?.reason === 'init_failed' || res?.reason === 'error' || String(res?.reason || '').startsWith('speak_failed')) {
-          const { showToast } = await import('./android-bridge.js');
+          const { showToast } = await import('../android/android-bridge.js');
           showToast('Layanan Text-to-Speech Android tidak merespons. Cek Speech Services di Pengaturan.');
         }
         return {

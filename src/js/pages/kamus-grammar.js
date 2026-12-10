@@ -1,5 +1,5 @@
-import { mountPage } from './page-lifecycle.js';
-import { SPEAKER_ICON_SVG, speakJapanese } from './speech.js';
+import { mountPage } from '../core/page-lifecycle.js';
+import { SPEAKER_ICON_SVG, speakJapanese } from '../core/speech.js';
 
 export const grammarEntries = [
   // 1. Struktur Kalimat & です

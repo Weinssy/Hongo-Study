@@ -1,7 +1,7 @@
-import { annotateJapanese } from './language.js';
-import { escapeHtml } from './study-core.js';
-import { SPEAKER_ICON_SVG, speakJapanese } from './speech.js';
-import { mountPage } from './page-lifecycle.js';
+import { annotateJapanese } from '../core/language.js';
+import { escapeHtml } from '../core/study-core.js';
+import { SPEAKER_ICON_SVG, speakJapanese } from '../core/speech.js';
+import { mountPage } from '../core/page-lifecycle.js';
 
 const ARCHITECTURE_TERMS = [
   ['城', 'しろ', 'shiro', 'Kastel', 'Benteng tradisional Jepang dengan fondasi batu melengkung dan menara utama.'],

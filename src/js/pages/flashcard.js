@@ -1,19 +1,19 @@
-import { quizData } from './quiz-data.js';
-import { escapeHtml, shuffle } from './study-core.js';
+import { quizData } from '../data/quiz-data.js';
+import { escapeHtml, shuffle } from '../core/study-core.js';
 import {
   buildSrsQueue,
   formatIntervalLabel,
   getEffectiveStreak,
   reviewCard,
-} from './srs-core.js';
+} from '../core/srs-core.js';
 import {
   getSrsMap,
   getStreak,
   recordSrsReview,
   recordVisit,
-} from './progress.js';
-import { speakJapanese } from './speech.js';
-import { mountPage } from './page-lifecycle.js';
+} from '../core/progress.js';
+import { speakJapanese } from '../core/speech.js';
+import { mountPage } from '../core/page-lifecycle.js';
 
 export function init(signal) {
   const categorySelector = document.querySelector('#srsCategorySelector');

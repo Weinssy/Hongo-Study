@@ -1,6 +1,6 @@
 import { Capacitor, registerPlugin } from '@capacitor/core';
 import { App } from '@capacitor/app';
-import { storage } from './storage.js';
+import { storage } from '../core/storage.js';
 import {
   isAllowedApkUrl,
   isUpdateAvailable,

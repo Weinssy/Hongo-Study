@@ -1,7 +1,7 @@
-import { createConversationState } from './study-core.js';
-import { recordVisit } from './progress.js';
-import { SPEAKER_ICON_SVG, speakJapanese } from './speech.js';
-import { mountPage } from './page-lifecycle.js';
+import { createConversationState } from '../core/study-core.js';
+import { recordVisit } from '../core/progress.js';
+import { SPEAKER_ICON_SVG, speakJapanese } from '../core/speech.js';
+import { mountPage } from '../core/page-lifecycle.js';
 
 const SCENARIOS = {
   kelas: {

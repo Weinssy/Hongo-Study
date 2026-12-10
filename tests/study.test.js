@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createStorage } from '../js/storage.js';
-import { createConversationState, createRound, isCorrectChoice, updateWrongAnswers, validWrongAnswers } from '../js/study-core.js';
-import { acceptsReading, normalizeRomaji } from '../js/romaji.js';
-import { quizData, vocabularyCount } from '../js/quiz-data.js';
+import { createStorage } from '../src/js/core/storage.js';
+import { createConversationState, createRound, isCorrectChoice, updateWrongAnswers, validWrongAnswers } from '../src/js/core/study-core.js';
+import { acceptsReading, normalizeRomaji } from '../src/js/core/romaji.js';
+import { quizData, vocabularyCount } from '../src/js/data/quiz-data.js';
 import { toHiragana } from 'wanakana';
 
 test('only the exact answer matches when date labels share a prefix', () => {

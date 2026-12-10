@@ -105,7 +105,7 @@ import { initMainPageContent } from './page-content.js';
         }, { passive: true });
       });
     }
-    import('./android-bridge.js').then(({ initAndroidBridge }) => {
+    import('../android/android-bridge.js').then(({ initAndroidBridge }) => {
       initAndroidBridge({
         closeMenu,
         isMenuOpen: () => menuButton?.getAttribute('aria-expanded') === 'true',

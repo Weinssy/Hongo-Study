@@ -1,8 +1,8 @@
-import { quizData, vocabularyCount } from './quiz-data.js';
-import { escapeHtml } from './study-core.js';
-import { getWrongAnswers } from './progress.js';
-import { SPEAKER_ICON_SVG, speakJapanese } from './speech.js';
-import { mountPage } from './page-lifecycle.js';
+import { quizData, vocabularyCount } from '../data/quiz-data.js';
+import { escapeHtml } from '../core/study-core.js';
+import { getWrongAnswers } from '../core/progress.js';
+import { SPEAKER_ICON_SVG, speakJapanese } from '../core/speech.js';
+import { mountPage } from '../core/page-lifecycle.js';
 
 export function init(signal) {
   const searchInput = document.querySelector('#vocabSearch');

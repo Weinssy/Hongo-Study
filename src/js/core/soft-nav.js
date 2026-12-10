@@ -50,14 +50,14 @@ export function detectPageKey(pathname = '') {
 
 async function loadFeatureModule(pageKey) {
   switch (pageKey) {
-    case 'kamus-grammar': return import('./kamus-grammar.js');
-    case 'kosakata': return import('./kosakata.js');
-    case 'kuis': return import('./kuis.js');
-    case 'flashcard': return import('./flashcard.js');
-    case 'kanji': return import('./kanji.js');
-    case 'percakapan': return import('./percakapan.js');
-    case 'tebak-huruf': return import('./tebak-huruf.js');
-    case 'lab-visual': return import('./lab-visual.js');
+    case 'kamus-grammar': return import('../pages/kamus-grammar.js');
+    case 'kosakata': return import('../pages/kosakata.js');
+    case 'kuis': return import('../pages/kuis.js');
+    case 'flashcard': return import('../pages/flashcard.js');
+    case 'kanji': return import('../pages/kanji.js');
+    case 'percakapan': return import('../pages/percakapan.js');
+    case 'tebak-huruf': return import('../pages/tebak-huruf.js');
+    case 'lab-visual': return import('../pages/lab-visual.js');
     default: return null;
   }
 }

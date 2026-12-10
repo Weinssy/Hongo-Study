@@ -1,8 +1,8 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
-import { quizData } from '../js/quiz-data.js';
-import { KANJI_N5 } from '../js/kanji-data.js';
-import { cleanSpeechText } from '../js/speech.js';
+import { quizData } from '../src/js/data/quiz-data.js';
+import { KANJI_N5 } from '../src/js/data/kanji-data.js';
+import { cleanSpeechText } from '../src/js/core/speech.js';
 
 const root = resolve(import.meta.dirname, '..');
 const phrases = new Set();
@@ -37,19 +37,19 @@ for (const item of KANJI_N5) {
 addPhrase('こんにちは、ほんごスタディです。');
 
 // 4. Roleplay Percakapan (ruby: '...')
-const percakapanSrc = await readFile(resolve(root, 'js/percakapan.js'), 'utf8');
+const percakapanSrc = await readFile(resolve(root, 'src/js/pages/percakapan.js'), 'utf8');
 for (const m of percakapanSrc.matchAll(/ruby:\s*'([^']+)'/g)) {
   addPhrase(rubyToSpoken(m[1]));
 }
 
 // 5. Lab Visual 2D terms
-const labSrc = await readFile(resolve(root, 'js/lab-visual.js'), 'utf8');
+const labSrc = await readFile(resolve(root, 'src/js/pages/lab-visual.js'), 'utf8');
 for (const m of labSrc.matchAll(/\[\s*'([^']+)'\s*,\s*'([^']+)'/g)) {
   addPhrase(m[2] || m[1]);
 }
 
-// 6. Kamus Grammar entries in js/kamus-grammar.js
-const mainSrc = await readFile(resolve(root, 'js/kamus-grammar.js'), 'utf8');
+// 6. Kamus Grammar entries in src/js/pages/kamus-grammar.js
+const mainSrc = await readFile(resolve(root, 'src/js/pages/kamus-grammar.js'), 'utf8');
 for (const m of mainSrc.matchAll(/example:'([^']+)'/g)) {
   addPhrase(rubyToSpoken(m[1]));
 }

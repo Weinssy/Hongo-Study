@@ -6,7 +6,7 @@ import { Filesystem, Directory, Encoding } from '@capacitor/filesystem';
 import { Share } from '@capacitor/share';
 import { buildProgressExportPayload, getHomeHref, isRootPath, resolveBackAction } from './android-navigation.js';
 import { initAndroidUpdater } from './android-updater.js';
-import { exportProgress } from './progress.js';
+import { exportProgress } from '../core/progress.js';
 
 const THEME_COLORS = { dark: '#121316', light: '#FAF8F5' };
 let toastTimer;

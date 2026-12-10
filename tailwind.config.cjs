@@ -5,7 +5,7 @@ module.exports = {
     "./src/partials/**/*.html",
     "./grammar/**/*.html",
     "./kosakata/**/*.html",
-    "./js/**/*.js"
+    "./src/js/**/*.js"
   ],
   theme: {
     extend: {

@@ -1,7 +1,7 @@
-import { createRound, escapeHtml } from './study-core.js';
-import { acceptsReading } from './romaji.js';
-import { getProgress, recordDrill, recordVisit } from './progress.js';
-import { mountPage } from './page-lifecycle.js';
+import { createRound, escapeHtml } from '../core/study-core.js';
+import { acceptsReading } from '../core/romaji.js';
+import { getProgress, recordDrill, recordVisit } from '../core/progress.js';
+import { mountPage } from '../core/page-lifecycle.js';
 
 const kana = [
   ['あいうえお', ['a', 'i', 'u', 'e', 'o']], ['かきくけこ', ['ka', 'ki', 'ku', 'ke', 'ko']],

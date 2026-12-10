@@ -7,7 +7,7 @@ import {
   getHomeHref,
   isRootPath,
   resolveBackAction,
-} from '../js/android-navigation.js';
+} from '../src/js/android/android-navigation.js';
 import {
   compareVersions,
   isAllowedApkUrl,
@@ -15,7 +15,7 @@ import {
   isVersionDismissed,
   selectLatestAndroidRelease,
   shouldCheckForUpdate,
-} from '../js/android-updater-core.js';
+} from '../src/js/android/android-updater-core.js';
 import {
   exportProgress,
   getProgress,
@@ -28,7 +28,7 @@ import {
   recordSrsReview,
   resetProgress,
   validateImportedProgress,
-} from '../js/progress.js';
+} from '../src/js/core/progress.js';
 import {
   DAY_MS,
   MIN_EF,
@@ -37,11 +37,11 @@ import {
   getEffectiveStreak,
   reviewCard,
   updateStreak,
-} from '../js/srs-core.js';
-import { cleanSpeechText } from '../js/speech.js';
-import { KANJI_CATEGORIES, KANJI_N5 } from '../js/kanji-data.js';
-import { grammarEntries } from '../js/kamus-grammar.js';
-import { detectPageKey, isSoftNavEligible } from '../js/soft-nav.js';
+} from '../src/js/core/srs-core.js';
+import { cleanSpeechText } from '../src/js/core/speech.js';
+import { KANJI_CATEGORIES, KANJI_N5 } from '../src/js/data/kanji-data.js';
+import { grammarEntries } from '../src/js/pages/kamus-grammar.js';
+import { detectPageKey, isSoftNavEligible } from '../src/js/core/soft-nav.js';
 
 test('isRootPath recognizes root paths and excludes nested sections', () => {
   for (const path of ['', '/', '/index.html', 'index.html', '/Hongo-Study/index.html', '/index.html?from=quiz#top']) {
@@ -434,7 +434,7 @@ test('KANJI_N5 dataset has 100 unique kanji with valid readings and categories',
 });
 
 test('bundled audio manifest maps 450 phrases to existing MP3 files', () => {
-  const manifestPath = resolve(import.meta.dirname, '../js/audio-manifest.json');
+  const manifestPath = resolve(import.meta.dirname, '../src/js/data/audio-manifest.json');
   const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
   const entries = Object.entries(manifest);
   assert.ok(entries.length >= 450, `Expected >= 450 clips, got ${entries.length}`);
