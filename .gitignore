@@ -16,3 +16,8 @@ android/build/
 android/app/build/
 *.keystore
 *.jks
+.agent/
+.github/context-mode/
+.unslopovich/
+.vscode/
+anti-slop/

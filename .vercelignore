@@ -3,6 +3,7 @@ dist-android/
 resources/
 anti-slop/
 docs/
+tests/
 .agent/
 .unslopovich/
 .vscode/
