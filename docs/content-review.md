@@ -1,6 +1,6 @@
 # Pemeriksaan konten pembelajaran
 
-`js/quiz-data.js` adalah sumber data untuk katalog dan kuis. ID memakai kategori dan tulisan Jepang sehingga tidak bergantung pada urutan entri. Jumlah katalog dihitung dari sumber ini; materi penjelasan manual dapat mencakup kosakata tambahan.
+`src/js/data/quiz-data.js` adalah sumber data untuk katalog dan kuis. ID memakai kategori dan tulisan Jepang sehingga tidak bergantung pada urutan entri. Jumlah katalog dihitung dari sumber ini; materi penjelasan manual dapat mencakup kosakata tambahan.
 
 Perubahan bacaan diperiksa secara manual, kemudian jalankan `npm test`. Pengujian memastikan format kana, kesesuaian transliterasi, ID unik, bacaan hari yang ditinjau, dan variasi romaji. Pengujian transliterasi tidak memverifikasi arti atau menggantikan peninjauan pengajar bahasa Jepang.
 

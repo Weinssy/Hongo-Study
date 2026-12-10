@@ -102,16 +102,27 @@ Progres kuis dan skor terbaik drill disimpan lokal serta dapat diunduh sebagai J
 ```text
 Hongo-Study/
 ├── .github/workflows/     Alur kerja otomatisasi deployment GitHub Actions
-├── css/                   File sumber Tailwind dan stylesheet kustom
+├── android/               Proyek native Android (Capacitor 8)
+├── docs/                  Dokumentasi teknis, review konten, dan PRD
 ├── grammar/               Halaman materi pola kalimat dan tata bahasa
-├── js/                    Logika aplikasi (kuis, data kosakata, tebak huruf)
 ├── kosakata/              Halaman materi kosakata tematik
-├── public/                Aset statis, tekstur 3D, dan data pendukung
-├── src/partials/          Komponen modular Handlebars (header, footer)
+├── public/                Aset statis, audio offline, tekstur 3D, dan favicon
+├── resources/             Source icon dan splash screen Android
+├── scripts/               Skrip build, cek tautan/anggaran, dan generator aset
+├── src/
+│   ├── css/               File sumber Tailwind dan stylesheet kustom
+│   ├── js/
+│   │   ├── android/       Bridge Capacitor, font offline, navigasi, updater
+│   │   ├── core/          Logika global, lifecycle, soft-nav, storage, speech, SRS
+│   │   ├── data/          Data kosakata, kanji N5, dan manifes audio
+│   │   └── pages/         Skrip fitur per halaman belajar
+│   └── partials/          Komponen modular Handlebars (header, footer, nav)
+├── tests/                 Pengujian unit logika belajar dan helper Android
 ├── DESIGN.md              Spesifikasi sistem desain dan panduan tipografi
 ├── index.html             Halaman beranda utama
 ├── package.json           Manifes proyek dan dependensi
 ├── tailwind.config.cjs    Konfigurasi tema, warna, dan ekstensi font
+├── vercel.json            Konfigurasi deployment dan cache headers Vercel
 └── vite.config.js         Konfigurasi bundler Vite dan plugin Handlebars
 ```
 

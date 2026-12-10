@@ -30,7 +30,7 @@ Repo saat ini memakai Vite dan halaman statis. Materi dan perilaku yang perlu di
 - Sudah tersedia normalisasi romaji, aturan variasi jawaban, dan pengujian logika belajar.
 - Situs memiliki materi tata bahasa, percakapan, dan modul visual yang tidak semuanya termasuk MVP V2.
 
-Audit menggunakan `js/quiz-data.js`, `js/progress.js`, dan panduan pemeriksaan konten yang sudah tersedia di folder dokumentasi. Pilih materi yang layak dipakai kembali setelah meninjau arti, bacaan, tingkat kesulitan, dan sumbernya. Jumlah kosakata lama tidak otomatis menjamin kesesuaian dengan materi N5.
+Audit menggunakan `src/js/data/quiz-data.js`, `src/js/core/progress.js`, dan panduan pemeriksaan konten yang sudah tersedia di folder dokumentasi. Pilih materi yang layak dipakai kembali setelah meninjau arti, bacaan, tingkat kesulitan, dan sumbernya. Jumlah kosakata lama tidak otomatis menjamin kesesuaian dengan materi N5.
 
 Situs lama tetap dapat diakses selama migrasi. V2 menyediakan tautan menuju materi lama yang belum dipindahkan. Data lokal lama tidak otomatis dikonversi menjadi interval atau tingkat penguasaan SRS karena tidak memiliki riwayat ulasan yang memadai. Pengguna tetap dapat menyimpan hasil ekspor lama.
 

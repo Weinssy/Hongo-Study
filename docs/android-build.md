@@ -80,7 +80,7 @@ Jika Anda juga mengubah berkas HTML, CSS, atau JS bersama, jalankan `npm run che
 
 ## 4. Regenerasi Ikon & Splash Screen
 
-Aset visual Android diturunkan langsung dari identitas `favicon.svg` dan `DESIGN.md` (Torii Red `#E14332`–`#C22F20`, Washi Paper `#FAF8F5`, Sumi Canvas `#121316`, dan kanji `日` putih).
+Aset visual Android diturunkan langsung dari identitas `public/favicon.svg` dan `DESIGN.md` (Torii Red `#E14332`–`#C22F20`, Washi Paper `#FAF8F5`, Sumi Canvas `#121316`, dan kanji `日` putih).
 
 1. Hasilkan 5 berkas sumber PNG resolusi tinggi di folder `resources/`:
 
