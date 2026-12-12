@@ -5,6 +5,7 @@ Portal pembelajaran bahasa Jepang interaktif berbasis web yang memadukan kurikul
 Demo langsung:
 - **Vercel (Utama)**: [https://hongo-study.vercel.app/](https://hongo-study.vercel.app/)
 - **GitHub Pages (Mirror masa peralihan)**: [https://weinssy.github.io/Hongo-Study/](https://weinssy.github.io/Hongo-Study/)
+- **Pendamping Latihan Terjadwal (SRS & Akun)**: [Hongo Study SRS](https://hongo-study-v2.vercel.app/) (`Weinssy/hongo-study-v2`)
 
 ---
 

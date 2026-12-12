@@ -121,8 +121,21 @@
         <section class="study-panel" aria-labelledby="aboutHeading">
           <h2 id="aboutHeading" class="font-display text-lg font-bold text-ink">Tentang Hongo Study</h2>
           <p class="mt-2 text-xs leading-relaxed text-slate-600">
-            Hongo Study adalah ruang belajar bahasa Jepang mandiri tingkat dasar (JLPT N5–N4) yang bekerja 100% offline. Seluruh riwayat kuis, jadwal Flashcard SRS, dan streak harian disimpan secara lokal di perangkat Anda tanpa akun atau pelacakan eksternal.
+            Hongo Study adalah portal referensi dan ruang belajar bahasa Jepang mandiri tingkat dasar (JLPT N5–N4) yang bekerja 100% offline. Seluruh riwayat kuis, jadwal Flashcard SRS, dan streak harian disimpan secara lokal di perangkat Anda tanpa akun atau pelacakan eksternal.
           </p>
+          {{#unless isAndroid}}
+          <p class="mt-3 text-xs leading-relaxed text-slate-600">
+            Ingin progres hafalan tersinkron antar perangkat dengan akun dan jadwal SM-2 terpusat? Kunjungi pendamping resminya:
+            <a
+              href="https://hongo-study-v2.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-semibold text-crimson underline underline-offset-2"
+            >
+              Hongo Study SRS ↗
+            </a>.
+          </p>
+          {{/unless}}
         </section>
       </div>
     </main>
